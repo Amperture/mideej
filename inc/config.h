@@ -12,6 +12,7 @@
 #define MIDI_SEND_TASK_PRIORITY 1
 #define MIDI_CONTROLLER 7
 
-#define ARRAY_SIZE(arr) (sizeof(arr) / sizeof((arr)[0]))
+// #define ARRAY_SIZE(arr) (sizeof(arr) / sizeof((arr)[0]))
+#include <zephyr/sys/util.h> // provides ARRAY_SIZE
 
 #endif // CONFIG_H

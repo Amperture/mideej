@@ -1,7 +1,7 @@
 #include "midi_setup.h"
 #include "config.h"
-#include "syscalls/device.h"
 #include "usb_setup.h"
+#include <zephyr/device.h>
 #include <zephyr/kernel.h>
 #include <zephyr/sys/printk.h>
 
